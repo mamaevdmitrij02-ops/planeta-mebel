@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="!B>;">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EFEBE9"/>
+      <stop offset="100%" style="stop-color:#D7CCC8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#g)"/>
+  <g transform="translate(150,160)">
+    <ellipse cx="300" cy="260" rx="240" ry="22" fill="#000" opacity="0.1"/>
+    <ellipse cx="300" cy="180" rx="260" ry="48" fill="#8D6E63" stroke="#5D4037" stroke-width="4"/>
+    <rect x="120" y="220" width="24" height="120" rx="4" fill="#6D4C41"/>
+    <rect x="456" y="220" width="24" height="120" rx="4" fill="#6D4C41"/>
+    <rect x="288" y="220" width="24" height="120" rx="4" fill="#6D4C41"/>
+  </g>
+  <text x="450" y="520" text-anchor="middle" fill="#3E2723" font-family="system-ui,sans-serif" font-size="22" font-weight="600">!B>; � :0B0;>3</text>
+</svg>

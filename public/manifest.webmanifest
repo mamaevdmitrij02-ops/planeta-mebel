@@ -1,0 +1,19 @@
+{
+  "name": "Планета Мебель",
+  "short_name": "Планета",
+  "description": "Каталог мебели, корзина, заказ в WhatsApp",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F7F5",
+  "theme_color": "#2E7D32",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/pwa-icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
